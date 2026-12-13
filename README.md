@@ -1,133 +1,153 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<!-- Trophies (Dynamic) -->
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=ranz-coder&theme=matrix&no-bg=true&no-frame=true&margin-w=15&column=7" alt="ranz-coder trophies" />
-</a>
+\<a href="[https://github.com/ryo-ma/github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy)">   \<img src="[https://github-profile-trophy.vercel.app/?username=ranz-coder&theme=matrix&no-bg=true&no-frame=true&margin-w=12&column=7](https://github-profile-trophy.vercel.app/?username=ranz-coder\&theme=matrix\&no-bg=true\&no-frame=true\&margin-w=12\&column=7)" alt="GitHub Trophies" /> \</a>
 
-<br><br>
+\<br>\<br>
 
-<!-- Terminal Typing Effect -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9C&center=true&vCenter=true&width=850&lines=%3E_+INITIATING+SECURE+CONNECTION...;%3E_+ACCESS+GRANTED.+WELCOME+TO+RANZ'S+TERMINAL;%3E_+$+whoami;%3E_+Ranz+-+Full-Stack+Dev+%7C+Bot+Automation+%7C+Pentester;%3E_+$+cd+\%2Fskills\%2Fcybersecurity\%2Fjava;\%3E_+Executing+Java+Payloads+for+Security+Audits...;\%3E_+$+systemctl+status+homelab-infrastructure;%3E_+Armbian+STB+Nodes+-+ONLINE+AND+SECURED;%3E_+Protecting+Minecraft+Servers+from+L4%2FL7+DDoS...;%3E_+Connection+Stable.+Awaiting+Command..." alt="Terminal Typing" />
+\<img src="[https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=900&height=60&lines=%3E\_+INITIALIZING+SECURE+CONNECTION...;%3E\_+ACCESS+GRANTED+-+WELCOME+TO+RANZ+TERMINAL;%3E\_+whoami;%3E\_+Full-Stack+Developer+%7C+Bot+Automation+%7C+Security+Research;%3E\_+Java+Security+Audits+and+Reverse+Engineering;%3E\_+Armbian+STB+Homelab+-+ONLINE;%3E\_+Minecraft+Server+Defense+and+Infrastructure;%3E\_+CONNECTION+STABLE.+AWAITING+COMMAND](https://readme-typing-svg.demolab.com/?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00FF9C\&center=true\&vCenter=true\&width=900\&height=60\&lines=%3E_+INITIALIZING+SECURE+CONNECTION...;%3E_+ACCESS+GRANTED+-+WELCOME+TO+RANZ+TERMINAL;%3E_+whoami;%3E_+Full-Stack+Developer+%7C+Bot+Automation+%7C+Security+Research;%3E_+Java+Security+Audits+and+Reverse+Engineering;%3E_+Armbian+STB+Homelab+-+ONLINE;%3E_+Minecraft+Server+Defense+and+Infrastructure;%3E_+CONNECTION+STABLE.+AWAITING+COMMAND)..." alt="Ranz Terminal Typing Animation" />
 
-<br><br>
+\<br>\<br>
 
-<a href="https://ranzzawok.my.id" target="_blank">
-  <img src="https://img.shields.io/badge/SECURE_PORTFOLIO-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=#00FF9C&borderColor=00FF9C" alt="Website" />
-</a>
-<a href="https://github.com/ranz-coder">
-  <img src="https://img.shields.io/badge/ENCRYPTED_COMMS-000000?style=for-the-badge&logo=github&logoColor=00FF9C&borderColor=00FF9C" alt="Github" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=ranz-coder&label=SYS_VIEWS&color=00FF9C&style=for-the-badge&labelColor=000000" alt="Profile Views" />
+\<a href="[https://ranzzawok.my.id](https://ranzzawok.my.id)">
+&#x20; \<img src="[https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=00FF9C](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge\&logo=googlechrome\&logoColor=00FF9C)" alt="Portfolio" />
+\</a>
+\<a href="[https://github.com/ranz-coder](https://github.com/ranz-coder)">
+&#x20; \<img src="[https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF9C](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge\&logo=github\&logoColor=00FF9C)" alt="GitHub" />
+\</a>
+\<img src="[https://komarev.com/ghpvc/?username=ranz-coder&label=PROFILE+VIEWS&color=00FF9C&style=for-the-badge&labelColor=000000](https://komarev.com/ghpvc/?username=ranz-coder\&label=PROFILE+VIEWS\&color=00FF9C\&style=for-the-badge\&labelColor=000000)" alt="Profile Views" />
 
-</div>
+\</div>
 
-<br><br>
+---
 
-### ❯_ EXECUTE: `./sysinfo.sh`
+### `01 // SYSTEM INFORMATION`
 
 ```text
-user@ranz-coder:~$ neofetch --backend ascii --source custom _,met$$$$$gg.          USER       : Ranz ,g$$$$$$$$$$$$$$$P.       ROLE       : Full-Stack Developer \vert{} Bot Engineer \vert{} Pentester ,g$$P"     """Y$$.".        LOCATION   : Tasikmalaya, West Java, ID (Asia/Jakarta) ,$$P'              `$$$.     UPTIME     : 24/7 (Fueled by Caffeine & Code)
-',$$P       ,ggs.     `$$b:   SHELL      : zsh / bash
-`d$$'     ,$P"'   .    $$$    KERNEL     : Linux (Armbian / Debian / Ubuntu)
- $$P      d$'     ,    $$P    FRONTEND   : React.js, Next.js (App Router), Vue, Vite, Tailwind
- $$:      $$.   -    ,d$$'    BACKEND    : Node.js, Bun, Express.js
- $$;      Y$b._   _,d$P'      INFRA      : Nginx, Cloudflare Tunnels, PM2, Docker
- Y$$.    `.`"Y$$$$P"'         MISSION    : Penetration Testing & Infrastructure Security
+ranz@github:~$ neofetch
+
+USER       : Ranz
+ROLE       : Full-Stack Developer | Bot Engineer | Security Research
+LOCATION   : Tasikmalaya, West Java, Indonesia
+TIMEZONE   : Asia/Jakarta
+SHELL      : Zsh / Bash
+OS         : Linux / Armbian / Debian / Ubuntu
+FRONTEND   : React.js, Next.js, Vue.js, Vite, Tailwind CSS
+BACKEND    : Node.js, Bun, Express.js
+DATABASE   : MongoDB, PostgreSQL, MySQL, SQLite
+INFRA      : Nginx, Cloudflare Tunnels, PM2, Docker
+FOCUS      : Application Security & Infrastructure Defense
+STATUS     : BUILDING. TESTING. SECURING.
 ```
 
-<br>
+### `02 // CURRENT DIRECTIVES`
 
-### ❯_ SCAN: `/var/log/current_directives.log`
+> Security is not a product, but a process. Understanding how systems fail is an essential part of learning how to defend them.
 
-> *"Security is not a product, but a process. To defend a system, one must first understand how to break it."*
+Fokus pengembangan saat ini mencakup aplikasi full-stack, otomatisasi sistem, analisis keamanan aplikasi, dan infrastruktur self-hosted.
 
-Saya adalah seorang pengembang yang berangkat dari membangun aplikasi *Full-Stack* dan otomatisasi sistem, yang kini sedang bertransisi ke dalam dunia **Offensive Security & Penetration Testing**. Berikut adalah fokus utama operasi saya saat ini:
+**`[01] Application Security & Java`**
 
-*   **🛡️ Cyber Security & Penetration Testing (The Java Path):** 
-    Saya secara intensif mempelajari **Java** bukan hanya untuk pengembangan *backend*, melainkan untuk keperluan **Penetration Testing**. Java adalah tulang punggung banyak aplikasi *enterprise* dan aplikasi Android (APK). Menguasai Java memungkinkan saya untuk melakukan *reverse engineering*, menganalisis kerentanan (*vulnerability assessment*), dan menulis *custom exploit* atau *payload* untuk mengaudit keamanan sistem secara mendalam.
-    
-*   **🤖 Advanced Bot Automation (WhatsApp Gateway):** 
-    Saya mengembangkan bot dan antarmuka *gateway* WhatsApp tingkat lanjut menggunakan library **Baileys** (`@whiskeysockets/baileys`) dan **neoxr**. Sistem ini dirancang untuk menangani ribuan *request* secara simultan, di-*hosting* pada lingkungan Linux, dan dipantau 24/7 menggunakan manajer proses **PM2**.
+Mempelajari Java untuk pengembangan aplikasi sekaligus analisis keamanan. Fokus meliputi pemahaman bytecode, reverse engineering, vulnerability assessment, dan pengujian keamanan aplikasi secara terkontrol.
 
-*   **🌐 The Armbian STB Homelab:** 
-    Saya tidak hanya menyewa server; saya membangun infrastruktur saya sendiri. Memanfaatkan perangkat *low-spec* seperti **Armbian Set-Top Box (aml-s9xx-box)** dan berbagai VPS, saya melakukan *self-hosting* untuk *environment* pengembangan saya. Semuanya diamankan di balik *reverse proxy* **Nginx** dan dijalur-amankan melewati **Cloudflare Tunnels** agar tidak terekspos langsung ke internet publik.
+**`[02] WhatsApp Bot Automation`**
 
-*   **🎮 Game Server Defense Systems:** 
-    Mengelola server **Minecraft Crossplay (Java & Bedrock)** berskala besar. Tantangan terbesarnya bukan pada *gameplay*, melainkan pada infrastruktur. Saya merancang arsitektur server, *proxy routing*, serta merumuskan mitigasi **Anti-DDoS (Layer 4 & Layer 7)** untuk memastikan *uptime* server tetap stabil meski di bawah serangan *botnet* atau *flood*.
+Membangun bot dan gateway WhatsApp menggunakan Node.js, Baileys (`@whiskeysockets/baileys`), dan neoxr. Fokus pada sistem modular, otomatisasi perintah, integrasi API, pengelolaan sesi, serta deployment menggunakan PM2.
 
-<br>
+**`[03] Armbian STB Homelab`**
 
-### ❯_ CAT: `tech_arsenal.json`
+Menggunakan perangkat low-spec seperti Armbian STB berbasis Amlogic sebagai bagian dari lingkungan self-hosted. Infrastruktur dikembangkan menggunakan Linux, Nginx, Docker, dan Cloudflare Tunnels sesuai kebutuhan layanan.
 
-Di bawah ini adalah *stack* teknologi yang saya gunakan untuk membangun aplikasi dan menghancurkan (mengaudit) celah keamanan.
+**`[04] Minecraft Infrastructure Defense`**
 
-<div align="center">
+Mengembangkan dan mengelola infrastruktur server Minecraft Java dan Bedrock. Fokus meliputi proxy routing, stabilitas jaringan, monitoring, serta mitigasi risiko DDoS Layer 4 dan Layer 7.
 
-| Kategori | Teknologi Utama |
-| :--- | :--- |
-| **💀 Security & OS** | <img src="https://skillicons.dev/icons?i=kali,linux,debian,ubuntu,bash,powershell" /> |
-| **☕ Core / Pentest** | <img src="https://skillicons.dev/icons?i=java,ts,js" /> |
-| **🌐 Frontend / UI** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,html,css" /> |
-| **⚙️ Backend & Engine** | <img src="https://skillicons.dev/icons?i=nodejs,bun,express,prisma" /> |
-| **🗄️ Datacenters** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,firebase" /> |
-| **🔌 Infra & DevOps** | <img src="https://skillicons.dev/icons?i=nginx,cloudflare,docker,vercel,git,github" /> |
+---
 
-</div>
+### `03 // TECHNOLOGY ARSENAL`
 
-<br>
+\<div align="center">
 
-### ❯_ MOUNT: `/projects/high_priority_targets`
+| Category                         | Technologies                                                                                                                                                                                          |
+| :------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Security & Operating Systems** | \<img src="[https://skillicons.dev/icons?i=kali,linux,debian,ubuntu,bash,powershell](https://skillicons.dev/icons?i=kali,linux,debian,ubuntu,bash,powershell)" alt="Security and OS" />               |
+| **Core Languages**               | \<img src="[https://skillicons.dev/icons?i=java,js,ts](https://skillicons.dev/icons?i=java,js,ts)" alt="Programming Languages" />                                                                     |
+| **Frontend & UI**                | \<img src="[https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,html,css](https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,html,css)" alt="Frontend Technologies" />           |
+| **Backend & Runtime**            | \<img src="[https://skillicons.dev/icons?i=nodejs,bun,express,prisma](https://skillicons.dev/icons?i=nodejs,bun,express,prisma)" alt="Backend Technologies" />                                        |
+| **Databases**                    | \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,firebase](https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,firebase)" alt="Databases" />                         |
+| **Infrastructure & DevOps**      | \<img src="[https://skillicons.dev/icons?i=nginx,cloudflare,docker,vercel,git,github](https://skillicons.dev/icons?i=nginx,cloudflare,docker,vercel,git,github)" alt="Infrastructure Technologies" /> |
 
-<div align="center">
-  <a href="https://github.com/ranz-coder/anti-ddos-mc">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ranz-coder&repo=anti-ddos-mc&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=00FF9C" width="45%" alt="Anti DDoS MC"/>
-  </a>
-  <a href="https://github.com/ranz-coder/wabot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ranz-coder&repo=wabot&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=00FF9C" width="45%" alt="WhatsApp Bot"/>
-  </a>
-</div>
+\</div>
 
-*   **`[ TARGET: anti-ddos-mc ]`**: Sistem pertahanan infrastruktur khusus untuk server Minecraft. Repositori ini fokus pada mitigasi *traffic* berbahaya (DDoS Layer 4/7, Bot Attack, Fake Packets) sebelum menyentuh *core* mesin server, memastikan stabilitas jaringan *homelab/VPS*.
-*   **`[ TARGET: wabot ]`**: Implementasi *Node.js* dan *Baileys* untuk otomatisasi WhatsApp berskala besar. Mendukung fitur *multi-device*, eksekusi perintah otomatis, dan integrasi API eksternal dengan latensi sangat rendah.
+---
 
-<br>
+### `04 // PRIORITY PROJECTS`
 
-### ❯_ FETCH: `github_analytics.api --live`
+\<div align="center">
 
-<div align="center">
-  <!-- GitHub Stats & Top Languages Side by Side -->
-  <img src="https://github-readme-stats.vercel.app/api?username=ranz-coder&show_icons=true&include_all_commits=true&count_private=true&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=00FF9C" height="195" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranz-coder&layout=compact&langs_count=6&theme=matrix&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=00FF9C" height="195" alt="Top Langs" />
-</div>
+\<a href="[https://github.com/ranz-coder/anti-ddos-mc](https://github.com/ranz-coder/anti-ddos-mc)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ranz-coder&repo=anti-ddos-mc&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/pin/?username=ranz-coder\&repo=anti-ddos-mc\&hide_border=true\&bg_color=0D1117\&title_color=00FF9C\&icon_color=00FF9C\&text_color=C9D1D9)" width="48%" alt="Anti-DDoS MC Repository" />
+\</a>
+\<a href="[https://github.com/ranz-coder/wabot](https://github.com/ranz-coder/wabot)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=ranz-coder&repo=wabot&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/pin/?username=ranz-coder\&repo=wabot\&hide_border=true\&bg_color=0D1117\&title_color=00FF9C\&icon_color=00FF9C\&text_color=C9D1D9)" width="48%" alt="WhatsApp Bot Repository" />
+\</a>
 
-<br>
+\</div>
 
-<div align="center">
-  <!-- GitHub Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ranz-coder&theme=matrix&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&dates=00FF9C&sideNums=00FF9C&sideLabels=00FF9C" alt="GitHub Streak" />
-</div>
+#### `TARGET: anti-ddos-mc`
 
-<br>
+Sistem pertahanan untuk infrastruktur server Minecraft, dengan perhatian pada lalu lintas jaringan, validasi koneksi, mitigasi penyalahgunaan protokol, dan stabilitas server.
 
-### ❯_ TRACKING: `contribution_matrix.svg`
+[Repository: anti-ddos-mc](https://github.com/ranz-coder/anti-ddos-mc)
 
-<div align="center">
-  <p><i>Menyadap aktivitas commit dan push ke dalam server GitHub...</i></p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake-dark.svg?palette=github-dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+#### `TARGET: wabot`
 
-<br>
+Proyek otomatisasi WhatsApp berbasis Node.js dan Baileys, dengan dukungan pengelolaan sesi, sistem perintah, dan integrasi layanan eksternal.
 
-### ❯_ SYSTEM HALTED. AWAITING YOUR SIGNAL...
+[Repository: wabot](https://github.com/ranz-coder/wabot)
 
-<div align="center">
-  <code>CONNECTION TERMINATED. TO RE-ESTABLISH, CONTACT VIA:</code><br><br>
-  <a href="https://ranzzawok.my.id">
-    <img src="https://img.shields.io/badge/RANZ_PORTFOLIO-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black&borderColor=00FF9C" alt="Website" />
-  </a>
-</div>
+---
+
+### `05 // GITHUB ANALYTICS`
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=ranz-coder&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=ranz-coder\&show_icons=true\&include_all_commits=true\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=00FF9C\&icon_color=00FF9C\&text_color=C9D1D9)" height="195" alt="GitHub Statistics" />
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ranz-coder&layout=compact&langs_count=8&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=ranz-coder\&layout=compact\&langs_count=8\&theme=dark\&hide_border=true\&bg_color=0D1117\&title_color=00FF9C\&text_color=C9D1D9)" height="195" alt="Most Used Languages" />
+
+\<br>\<br>
+
+\<img src="[https://streak-stats.demolab.com/?user=ranz-coder&theme=dark&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&dates=C9D1D9&sideNums=00FF9C&sideLabels=C9D1D9](https://streak-stats.demolab.com/?user=ranz-coder\&theme=dark\&hide_border=true\&background=0D1117\&ring=00FF9C\&fire=00FF9C\&currStreakLabel=00FF9C\&dates=C9D1D9\&sideNums=00FF9C\&sideLabels=C9D1D9)" alt="GitHub Contribution Streak" />
+
+\</div>
+
+---
+
+### `06 // CONTRIBUTION MATRIX`
+
+\<div align="center">
+
+\<p>\<i>Tracking commits, contributions, and development activity.\</i>\</p>
+
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake Animation" src="[https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/ranz-coder/ranz-coder/output/github-contribution-grid-snake.svg)"> \</picture>
+
+\</div>
+
+---
+
+### `07 // CONNECTION TERMINATED`
+
+\<div align="center">
+
+```text
+SYSTEM STATUS : OPERATIONAL
+NETWORK       : CONNECTED
+NEXT ACTION   : BUILD SOMETHING USEFUL
+```
+
+\<a href="[https://ranzzawok.my.id](https://ranzzawok.my.id)">   \<img src="[https://img.shields.io/badge/OPEN_PORTFOLIO-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=000000](https://img.shields.io/badge/OPEN_PORTFOLIO-00FF9C?style=for-the-badge\&logo=googlechrome\&logoColor=000000)" alt="Open Portfolio" /> \</a> \<a href="[https://github.com/ranz-coder](https://github.com/ranz-coder)">   \<img src="[https://img.shields.io/badge/VIEW_REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=00FF9C](https://img.shields.io/badge/VIEW_REPOSITORIES-000000?style=for-the-badge\&logo=github\&logoColor=00FF9C)" alt="View Repositories" /> \</a>
+
+\<br>\<br>
+
+\<code>CONNECTION STABLE. AWAITING NEXT COMMAND...\</code>
+
+\</div>
